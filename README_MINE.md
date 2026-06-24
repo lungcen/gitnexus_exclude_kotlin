@@ -1,4 +1,4 @@
-去除koltin语言的警告
+去除Kotlin语言的警告
 
 npm install
 先在shared目录运行
